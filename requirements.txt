@@ -1,0 +1,16 @@
+
+streamlit
+groq
+supabase
+python-dotenv
+pandas
+fastapi
+uvicorn[standard]
+apscheduler
+resend
+
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+itsdangerous

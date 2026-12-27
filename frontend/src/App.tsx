@@ -5,11 +5,34 @@ import CareerRoadmap from "./components/CareerRoadmap";
 import WellnessPage from "./components/WellnessPage";
 import { useState, useEffect, useCallback } from "react";
 import ReactMarkdown from "react-markdown";
+
 import {
-  Sparkles, LayoutDashboard, MessageCircle, CheckSquare,
-  CalendarDays, TrendingUp, Heart, UserRound,
-  Plus, Send, Droplets, Footprints, Moon,
+  Sparkles,
+  LayoutDashboard,
+  MessageCircle,
+  CheckSquare,
+  CalendarDays,
+  TrendingUp,
+  Heart,
+  UserRound,
+  Plus,
+  Send,
+  Droplets,
+  Footprints,
+  Moon,
+  AlertCircle,
+  Leaf,
+  Clock,
+  Check,
+  Pencil,
+  Trash2,
+  BellRing,
+  X,
+  ArrowUpRight,
+  Coffee,
+  CalendarClock,
 } from "lucide-react";
+
 import ProfilePage from "./components/ProfilePage";
 import { supabase } from "./lib/supabase";
 import "./App.css";

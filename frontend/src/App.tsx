@@ -7,10 +7,8 @@ import { useState, useEffect, useCallback } from "react";
 import ReactMarkdown from "react-markdown";
 import {
   Sparkles, LayoutDashboard, MessageCircle, CheckSquare,
-  CalendarDays, TrendingUp, Heart, UserRound, Bell,
-  Search, Plus, Send, Droplets, Footprints, Moon,
-  ArrowUpRight, X, Check, Coffee, Clock, AlertCircle,
-  Leaf, BellRing, CalendarClock, Pencil, Trash2
+  CalendarDays, TrendingUp, Heart, UserRound,
+  Plus, Send, Droplets, Footprints, Moon,
 } from "lucide-react";
 import ProfilePage from "./components/ProfilePage";
 import { supabase } from "./lib/supabase";

@@ -616,7 +616,7 @@ const sleepHealthMessage =
             fiber_g: item.fiber_g,
           }));
 
-        const response = await fetch("/api/meals", {
+        const response = await fetch(`${API_BASE_URL}/api/meals`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",

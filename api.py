@@ -156,9 +156,10 @@ app = FastAPI(title="LifeAdmin AI API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "https://urban-bassoon-74j6qjjj94rhx75-5173.app.github.dev"
-    ],
+   allow_origins=[
+    "https://lifeadmin-ai-1.onrender.com",
+    "https://urban-bassoon-74j6qjjj94rhx75-5173.app.github.dev"
+],
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=[

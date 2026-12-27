@@ -435,7 +435,7 @@ const sleepHealthMessage =
       const token = await getAccessToken();
 
       const response = await fetch(
-        `/api/meals?meal_date=${encodeURIComponent(date)}`,
+       `${API_BASE_URL}/api/meals?meal_date=${encodeURIComponent(date)}`
         {
           method: "GET",
           headers: {

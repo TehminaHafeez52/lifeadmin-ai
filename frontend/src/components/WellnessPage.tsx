@@ -71,7 +71,31 @@ const getLocalDate = () => {
 };
 
 
+
 async function readApiResponse(response: Response): Promise<any> {
+  const text = await response.text();
+
+  // Some successful backend endpoints return no response body.
+  // Treat an empty successful response as an empty object.
+  if (!text.trim()) {
+    if (response.ok) {
+      return {};
+    }
+
+    throw new Error(
+      `The server returned an empty response (HTTP ${response.status}).`
+    );
+  }
+
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error(
+      `The server returned an invalid response (HTTP ${response.status}). Please check the backend API.`
+    );
+  }
+}
+
   const text = await response.text();
 
   // Some successful backend endpoints return no response body.

@@ -146,7 +146,9 @@ export default function CareerRoadmap() {
 
       // 3. Ask the backend to analyze the saved profile using Groq AI.
       // The backend retrieves the same user's profile using their authenticated ID.
-      const response = await fetch("/api/career/roadmap", {
+      const response = await fetch(
+  `${API_BASE_URL}/api/career/roadmap`,
+  {
         method: "GET",
         headers: {
           Accept: "application/json",

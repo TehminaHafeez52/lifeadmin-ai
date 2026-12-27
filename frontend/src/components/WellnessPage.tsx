@@ -24,6 +24,10 @@ import {
   type FoodItem,
 } from "../foodDatabase";
 
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || ""
+).replace(/\/$/, "");
+
 type MealType = "breakfast" | "lunch" | "dinner" | "snack";
 
 interface MealEntry {

@@ -52,7 +52,9 @@ interface CareerRoadmapData {
   learning_resources: LearningResource[];
   next_steps: string[];
 }
-
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || ""
+).trim().replace(/\/$/, "");
 export default function CareerRoadmap() {
   const [roadmap, setRoadmap] = useState<CareerRoadmapData | null>(null);
   const [loading, setLoading] = useState(false);
